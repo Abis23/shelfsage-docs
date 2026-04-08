@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShelfSage — Kullanım Şartları / Terms of Use</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sage: #2D6A4F;
+    --sage-dark: #1B4332;
+    --sage-light: #D8F3DC;
+    --gold: #B8860B;
+    --parchment: #FDFBF7;
+    --ink: #2C2C2C;
+    --ink-muted: #6B7280;
+    --border: #E8E4DD;
+    --max-w: 720px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', -apple-system, sans-serif;
+    background: var(--parchment);
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .header {
+    background: linear-gradient(135deg, var(--sage-dark) 0%, var(--sage) 100%);
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  .header-brand {
+    font-family: 'Lora', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: -0.5px;
+  }
+  .header-brand span { color: var(--sage-light); }
+  .header-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.7);
+    margin-top: 6px;
+  }
+  .header-date {
+    font-size: 13px;
+    color: rgba(255,255,255,0.45);
+    margin-top: 10px;
+  }
+
+  .lang-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px 24px 0;
+  }
+  .lang-btn {
+    padding: 6px 18px;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    background: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink-muted);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .lang-btn.active {
+    background: var(--sage);
+    color: #fff;
+    border-color: var(--sage);
+  }
+
+  .content {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 32px 24px 80px;
+  }
+  .lang-section { display: none; }
+  .lang-section.active { display: block; }
+
+  h2 {
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--sage-dark);
+    margin: 36px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--sage-light);
+  }
+  h2:first-child { margin-top: 0; }
+
+  p { margin-bottom: 14px; font-size: 15px; }
+  
+  ul {
+    margin: 0 0 14px 20px;
+    font-size: 15px;
+  }
+  li { margin-bottom: 6px; }
+
+  strong { font-weight: 600; color: var(--sage-dark); }
+
+  a { color: var(--sage); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+  a:hover { border-bottom-color: var(--sage); }
+
+  .info-box {
+    background: var(--sage-light);
+    border-left: 3px solid var(--sage);
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    margin: 20px 0;
+    font-size: 14px;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 32px 24px;
+    border-top: 1px solid var(--border);
+    max-width: var(--max-w);
+    margin: 0 auto;
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+  .footer a { color: var(--sage); }
+
+  @media (max-width: 480px) {
+    .header { padding: 36px 20px 32px; }
+    .header-brand { font-size: 24px; }
+    .content { padding: 24px 20px 60px; }
+    h2 { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-brand">Shelf<span>Sage</span></div>
+  <div class="header-title">Kullanım Şartları / Terms of Use</div>
+  <div class="header-date">Son güncelleme / Last updated: 17 Mart 2026</div>
+</div>
+
+<div class="lang-toggle">
+  <button class="lang-btn active" onclick="switchLang('tr')">Türkçe</button>
+  <button class="lang-btn" onclick="switchLang('en')">English</button>
+</div>
+
+<div class="content">
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- TÜRKÇE                                 -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="lang-tr" class="lang-section active">
+
+    <h2>1. Kabul</h2>
+    <p>ShelfSage uygulamasını indirerek veya kullanarak bu kullanım şartlarını kabul etmiş olursunuz. Şartları kabul etmiyorsanız lütfen uygulamayı kullanmayınız.</p>
+
+    <h2>2. Hizmet Tanımı</h2>
+    <p>ShelfSage, kişisel kitap kütüphanesi yönetimi, okuma takibi ve AI destekli kitap sohbeti sunan bir iOS uygulamasıdır. Uygulama ücretsiz (Free) ve ücretli (Pro) abonelik katmanlarıyla sunulmaktadır.</p>
+
+    <h2>3. Kullanıcı Hesabı</h2>
+    <p>ShelfSage ayrı bir hesap oluşturma gerektirmez. Kimlik doğrulama, Apple iCloud hesabınız aracılığıyla otomatik olarak yapılır. iCloud hesabınızın güvenliğinden siz sorumlusunuz.</p>
+
+    <h2>4. Abonelik ve Ödeme</h2>
+    <ul>
+      <li>Pro abonelik aylık veya yıllık olarak sunulur.</li>
+      <li>Ödeme, Apple ID'nize bağlı ödeme yönteminden Apple tarafından tahsil edilir.</li>
+      <li>Abonelik, mevcut dönem sona ermeden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir.</li>
+      <li>Ücretsiz deneme süresi sunulması halinde, kullanılmayan kısım satın alma yapıldığında düşer.</li>
+      <li>Aboneliğinizi iPhone Ayarlar &gt; Apple ID &gt; Abonelikler bölümünden yönetebilir ve iptal edebilirsiniz.</li>
+    </ul>
+
+    <h2>5. Sage AI Kullanımı</h2>
+    <ul>
+      <li>Sage AI yalnızca kitaplar, okuma alışkanlıkları ve edebi konularda yardımcı olmak üzere tasarlanmıştır.</li>
+      <li>AI yanıtları otomatik olarak üretilir ve her zaman doğru veya eksiksiz olmayabilir. Bilgi doğruluğunu bağımsız kaynaklardan teyit etmeniz önerilir.</li>
+      <li>AI'ya gönderdiğiniz mesajlar yanıt oluşturmak için üçüncü taraf AI hizmetine (Google Gemini) iletilir.</li>
+      <li>Free kullanıcılar aylık sınırlı, Pro kullanıcılar aylık yüksek limitli AI mesaj hakkına sahiptir.</li>
+    </ul>
+
+    <h2>6. Kabul Edilebilir Kullanım</h2>
+    <p>Uygulamayı kullanırken aşağıdakileri yapmamayı kabul edersiniz:</p>
+    <ul>
+      <li>Uygulamayı tersine mühendislik, decompile veya disassemble etmek</li>
+      <li>AI özelliğini kötüye kullanmak, spam veya otomatik toplu istek göndermek</li>
+      <li>Yasadışı içerik oluşturmak veya paylaşmak amacıyla kullanmak</li>
+      <li>Diğer kullanıcıların hizmetini olumsuz etkileyecek şekilde kullanmak</li>
+    </ul>
+
+    <h2>7. Fikri Mülkiyet</h2>
+    <p>ShelfSage uygulaması, tasarımı, logosu ve Sage karakter konsepti dahil tüm fikri mülkiyet hakları geliştiriciye aittir. Kütüphanenize eklediğiniz kitap verileri ve notlar size aittir.</p>
+
+    <h2>8. Sorumluluk Sınırlaması</h2>
+    <p>ShelfSage "olduğu gibi" sunulmaktadır. Uygulamanın kesintisiz veya hatasız çalışacağı garanti edilmez. AI yanıtlarının doğruluğu garanti edilmez. Veri kaybından veya hizmet kesintisinden kaynaklanan zararlardan sorumluluk kabul edilmez.</p>
+
+    <h2>9. Hizmet Değişiklikleri</h2>
+    <p>Uygulamanın özelliklerini, fiyatlandırmasını veya bu şartları önceden bildirimde bulunarak değiştirme hakkımız saklıdır. Önemli değişiklikler uygulama içinden duyurulacaktır.</p>
+
+    <h2>10. Fesih</h2>
+    <p>Bu şartları ihlal etmeniz durumunda hizmetinizi askıya alma veya sonlandırma hakkımız saklıdır. Uygulamayı istediğiniz zaman silerek kullanımı sonlandırabilirsiniz.</p>
+
+    <h2>11. Uygulanacak Hukuk</h2>
+    <p>Bu şartlar Türkiye Cumhuriyeti yasalarına tabidir.</p>
+
+    <h2>12. İletişim</h2>
+    <p>Sorularınız için: <a href="mailto:shelfsage@proton.me">shelfsage@proton.me</a></p>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- ENGLISH                                -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="lang-en" class="lang-section">
+
+    <h2>1. Acceptance</h2>
+    <p>By downloading or using ShelfSage, you agree to these terms. If you do not agree, please do not use the application.</p>
+
+    <h2>2. Service Description</h2>
+    <p>ShelfSage is an iOS application offering personal book library management, reading tracking, and AI-powered book discussions. The app is available in Free and paid Pro subscription tiers.</p>
+
+    <h2>3. User Account</h2>
+    <p>ShelfSage does not require a separate account. Authentication is handled automatically through your Apple iCloud account. You are responsible for the security of your iCloud account.</p>
+
+    <h2>4. Subscription and Payment</h2>
+    <ul>
+      <li>Pro subscription is offered on monthly or annual basis.</li>
+      <li>Payment is collected by Apple through the payment method linked to your Apple ID.</li>
+      <li>Subscriptions automatically renew unless cancelled at least 24 hours before the current period ends.</li>
+      <li>If a free trial is offered, any unused portion is forfeited upon purchase.</li>
+      <li>You can manage and cancel your subscription via iPhone Settings &gt; Apple ID &gt; Subscriptions.</li>
+    </ul>
+
+    <h2>5. Sage AI Usage</h2>
+    <ul>
+      <li>Sage AI is designed solely to assist with books, reading habits, and literary topics.</li>
+      <li>AI responses are automatically generated and may not always be accurate or complete. You are encouraged to verify information through independent sources.</li>
+      <li>Messages you send to the AI are transmitted to a third-party AI service (Google Gemini) to generate responses.</li>
+      <li>Free users have a limited monthly AI message allowance; Pro users have a higher monthly limit.</li>
+    </ul>
+
+    <h2>6. Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Reverse engineer, decompile, or disassemble the application</li>
+      <li>Abuse the AI feature, send spam, or make automated bulk requests</li>
+      <li>Use the app to create or share illegal content</li>
+      <li>Use the app in any way that negatively impacts other users' service</li>
+    </ul>
+
+    <h2>7. Intellectual Property</h2>
+    <p>All intellectual property rights in ShelfSage, including its design, logo, and Sage character concept, belong to the developer. Book data and notes you add to your library remain yours.</p>
+
+    <h2>8. Limitation of Liability</h2>
+    <p>ShelfSage is provided "as is." We do not guarantee uninterrupted or error-free operation. Accuracy of AI responses is not guaranteed. We are not liable for damages arising from data loss or service interruptions.</p>
+
+    <h2>9. Service Changes</h2>
+    <p>We reserve the right to modify the app's features, pricing, or these terms with prior notice. Significant changes will be announced through the app.</p>
+
+    <h2>10. Termination</h2>
+    <p>We reserve the right to suspend or terminate your access if you violate these terms. You may terminate your use at any time by deleting the app.</p>
+
+    <h2>11. Governing Law</h2>
+    <p>These terms are governed by the laws of the Republic of Turkey.</p>
+
+    <h2>12. Contact</h2>
+    <p>For questions: <a href="mailto:shelfsage@proton.me">shelfsage@proton.me</a></p>
+
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>&copy; 2026 ShelfSage. Tüm hakları saklıdır / All rights reserved.</p>
+  <p style="margin-top: 6px;"><a href="privacy-policy.html">Gizlilik Politikası / Privacy Policy</a></p>
+</div>
+
+<script>
+function switchLang(lang) {
+  document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('lang-' + lang).classList.add('active');
+  document.querySelector('[onclick="switchLang(\'' + lang + '\')"]').classList.add('active');
+}
+</script>
+
+</body>
+</html>

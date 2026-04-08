@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShelfSage — Gizlilik Politikası / Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sage: #2D6A4F;
+    --sage-dark: #1B4332;
+    --sage-light: #D8F3DC;
+    --gold: #B8860B;
+    --parchment: #FDFBF7;
+    --ink: #2C2C2C;
+    --ink-muted: #6B7280;
+    --border: #E8E4DD;
+    --max-w: 720px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', -apple-system, sans-serif;
+    background: var(--parchment);
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: linear-gradient(135deg, var(--sage-dark) 0%, var(--sage) 100%);
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  .header-brand {
+    font-family: 'Lora', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: -0.5px;
+  }
+  .header-brand span { color: var(--sage-light); }
+  .header-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.7);
+    margin-top: 6px;
+  }
+  .header-date {
+    font-size: 13px;
+    color: rgba(255,255,255,0.45);
+    margin-top: 10px;
+  }
+
+  /* ── Language Toggle ── */
+  .lang-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px 24px 0;
+  }
+  .lang-btn {
+    padding: 6px 18px;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    background: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink-muted);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .lang-btn.active {
+    background: var(--sage);
+    color: #fff;
+    border-color: var(--sage);
+  }
+
+  /* ── Content ── */
+  .content {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 32px 24px 80px;
+  }
+  .lang-section { display: none; }
+  .lang-section.active { display: block; }
+
+  h2 {
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--sage-dark);
+    margin: 36px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--sage-light);
+  }
+  h2:first-child { margin-top: 0; }
+
+  p { margin-bottom: 14px; font-size: 15px; }
+  
+  ul {
+    margin: 0 0 14px 20px;
+    font-size: 15px;
+  }
+  li { margin-bottom: 6px; }
+
+  strong { font-weight: 600; color: var(--sage-dark); }
+
+  a { color: var(--sage); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+  a:hover { border-bottom-color: var(--sage); }
+
+  .info-box {
+    background: var(--sage-light);
+    border-left: 3px solid var(--sage);
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    margin: 20px 0;
+    font-size: 14px;
+  }
+
+  /* ── Footer ── */
+  .footer {
+    text-align: center;
+    padding: 32px 24px;
+    border-top: 1px solid var(--border);
+    max-width: var(--max-w);
+    margin: 0 auto;
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+  .footer a { color: var(--sage); }
+
+  @media (max-width: 480px) {
+    .header { padding: 36px 20px 32px; }
+    .header-brand { font-size: 24px; }
+    .content { padding: 24px 20px 60px; }
+    h2 { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-brand">Shelf<span>Sage</span></div>
+  <div class="header-title">Gizlilik Politikası / Privacy Policy</div>
+  <div class="header-date">Son güncelleme / Last updated: 17 Mart 2026</div>
+</div>
+
+<div class="lang-toggle">
+  <button class="lang-btn active" onclick="switchLang('tr')">Türkçe</button>
+  <button class="lang-btn" onclick="switchLang('en')">English</button>
+</div>
+
+<div class="content">
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- TÜRKÇE                                 -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="lang-tr" class="lang-section active">
+
+    <h2>1. Genel Bakış</h2>
+    <p>ShelfSage, kişisel kitap kütüphanenizi yönetmenize yardımcı olan bir iOS uygulamasıdır. Gizliliğinize saygı duyarız ve verilerinizi yalnızca uygulamanın temel işlevlerini sağlamak amacıyla kullanırız.</p>
+    <p>Bu politika, hangi verilerin toplandığını, nasıl kullanıldığını ve haklarınızı açıklar.</p>
+
+    <h2>2. Toplanan Veriler</h2>
+
+    <p><strong>Cihazınızda Saklanan Veriler (Yerel)</strong></p>
+    <ul>
+      <li>Kitap bilgileri (başlık, yazar, ISBN, sayfa sayısı, kapak görseli URL'i)</li>
+      <li>Okuma durumu, ilerleme, notlar ve puanlamalar</li>
+      <li>Raf düzeni ve tercihler</li>
+      <li>Tema ve uygulama ayarları</li>
+    </ul>
+    <p>Bu veriler SwiftData kullanılarak cihazınızda saklanır ve yalnızca Pro abonelikte iCloud üzerinden kendi cihazlarınız arasında senkronize edilir.</p>
+
+    <p><strong>AI Sohbet Verileri</strong></p>
+    <ul>
+      <li>Sage AI'ya gönderdiğiniz mesajlar, yanıt oluşturmak amacıyla Google Gemini API'ye iletilir.</li>
+      <li>Kitap bağlamı (okuduğunuz kitabın başlığı, yazarı, ilerlemeniz) sohbet kalitesini artırmak için AI'ya gönderilir.</li>
+      <li>Sohbet geçmişi yalnızca cihazınızda saklanır. Google'ın veri saklama politikası için <a href="https://ai.google.dev/terms" target="_blank">Google AI Hizmet Şartları</a>'na bakınız.</li>
+    </ul>
+
+    <p><strong>Otomatik Olarak Toplanan Veriler</strong></p>
+    <ul>
+      <li>Aylık AI mesaj sayacı (UserDefaults'ta saklanır, sunucuya gönderilmez)</li>
+      <li>Abonelik durumu (Apple StoreKit aracılığıyla yönetilir)</li>
+    </ul>
+
+    <div class="info-box">
+      <strong>Toplamadığımız veriler:</strong> Konum bilgisi, kişi listesi, tarayıcı geçmişi, reklam tanımlayıcıları veya cihaz parmak izi bilgisi. Herhangi bir üçüncü taraf analitik veya reklam SDK'sı kullanmıyoruz.
+    </div>
+
+    <h2>3. Verilerin Kullanım Amaçları</h2>
+    <ul>
+      <li>Kütüphane yönetimi ve okuma takibi özelliklerini sağlamak</li>
+      <li>ISBN barkod taraması ile kitap bilgilerini Google Books API'den getirmek</li>
+      <li>Sage AI sohbet deneyimini sunmak</li>
+      <li>Abonelik durumunu yönetmek</li>
+      <li>Cihazlar arası senkronizasyon (yalnızca Pro, CloudKit üzerinden)</li>
+    </ul>
+
+    <h2>4. Üçüncü Taraf Hizmetler</h2>
+    <ul>
+      <li><strong>Google Books API:</strong> ISBN ile kitap bilgisi sorgulama. <a href="https://policies.google.com/privacy" target="_blank">Google Gizlilik Politikası</a></li>
+      <li><strong>Google Gemini API:</strong> AI sohbet yanıtları oluşturma. <a href="https://ai.google.dev/terms" target="_blank">Google AI Şartları</a></li>
+      <li><strong>Apple CloudKit:</strong> Pro kullanıcılar için cihazlar arası veri senkronizasyonu. <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Gizlilik Politikası</a></li>
+      <li><strong>Apple StoreKit:</strong> Abonelik işlemleri. Ödeme bilgileri doğrudan Apple tarafından yönetilir.</li>
+    </ul>
+
+    <h2>5. Veri Güvenliği</h2>
+    <p>Tüm ağ iletişimi HTTPS şifrelemesi ile korunur. Verileriniz cihazınızda yerel olarak saklanır ve iCloud senkronizasyonu Apple'ın uçtan uca şifreleme altyapısını kullanır.</p>
+
+    <h2>6. Çocukların Gizliliği</h2>
+    <p>ShelfSage 13 yaşın altındaki çocuklardan bilerek veri toplamaz. Ebeveynler veya veliler, çocuklarının veri paylaştığını düşünürlerse bizimle iletişime geçebilir.</p>
+
+    <h2>7. Haklarınız</h2>
+    <ul>
+      <li><strong>Verilerinizi silme:</strong> Uygulama içinden tüm kitaplarınızı ve verilerinizi silebilirsiniz.</li>
+      <li><strong>Abonelik iptali:</strong> iPhone Ayarlar &gt; Apple ID &gt; Abonelikler üzerinden istediğiniz zaman iptal edebilirsiniz.</li>
+      <li><strong>İletişim:</strong> Gizlilik sorularınız için bize ulaşabilirsiniz.</li>
+    </ul>
+
+    <h2>8. Değişiklikler</h2>
+    <p>Bu politika güncellenebilir. Önemli değişiklikler yapıldığında uygulama içinden bildirim yapılır. Son güncelleme tarihi sayfanın başında belirtilmiştir.</p>
+
+    <h2>9. İletişim</h2>
+    <p>Gizlilik ile ilgili sorularınız için: <a href="mailto:shelfsage@proton.me">shelfsage@proton.me</a></p>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- ENGLISH                                -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="lang-en" class="lang-section">
+
+    <h2>1. Overview</h2>
+    <p>ShelfSage is an iOS application that helps you manage your personal book library. We respect your privacy and only use your data to provide the app's core functionality.</p>
+    <p>This policy explains what data is collected, how it is used, and what rights you have.</p>
+
+    <h2>2. Data We Collect</h2>
+
+    <p><strong>Data Stored on Your Device (Local)</strong></p>
+    <ul>
+      <li>Book information (title, author, ISBN, page count, cover image URL)</li>
+      <li>Reading status, progress, notes, and ratings</li>
+      <li>Shelf organization and preferences</li>
+      <li>Theme and app settings</li>
+    </ul>
+    <p>This data is stored locally on your device using SwiftData and is only synced across your own devices via iCloud with a Pro subscription.</p>
+
+    <p><strong>AI Chat Data</strong></p>
+    <ul>
+      <li>Messages you send to Sage AI are transmitted to the Google Gemini API to generate responses.</li>
+      <li>Book context (title, author, and your reading progress) is sent to the AI to improve conversation quality.</li>
+      <li>Chat history is stored only on your device. For Google's data retention policies, see <a href="https://ai.google.dev/terms" target="_blank">Google AI Terms of Service</a>.</li>
+    </ul>
+
+    <p><strong>Automatically Collected Data</strong></p>
+    <ul>
+      <li>Monthly AI message counter (stored in UserDefaults, never sent to a server)</li>
+      <li>Subscription status (managed through Apple StoreKit)</li>
+    </ul>
+
+    <div class="info-box">
+      <strong>Data we do NOT collect:</strong> Location, contacts, browsing history, advertising identifiers, or device fingerprinting. We do not use any third-party analytics or advertising SDKs.
+    </div>
+
+    <h2>3. How We Use Your Data</h2>
+    <ul>
+      <li>Providing library management and reading tracking features</li>
+      <li>Fetching book information from Google Books API via ISBN barcode scanning</li>
+      <li>Delivering the Sage AI chat experience</li>
+      <li>Managing subscription status</li>
+      <li>Cross-device sync (Pro only, via CloudKit)</li>
+    </ul>
+
+    <h2>4. Third-Party Services</h2>
+    <ul>
+      <li><strong>Google Books API:</strong> Book information lookup by ISBN. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+      <li><strong>Google Gemini API:</strong> AI chat response generation. <a href="https://ai.google.dev/terms" target="_blank">Google AI Terms</a></li>
+      <li><strong>Apple CloudKit:</strong> Cross-device data sync for Pro users. <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a></li>
+      <li><strong>Apple StoreKit:</strong> Subscription transactions. Payment information is managed directly by Apple.</li>
+    </ul>
+
+    <h2>5. Data Security</h2>
+    <p>All network communication is protected with HTTPS encryption. Your data is stored locally on your device, and iCloud sync uses Apple's end-to-end encryption infrastructure.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>ShelfSage does not knowingly collect data from children under 13. Parents or guardians who believe their child has shared data may contact us.</p>
+
+    <h2>7. Your Rights</h2>
+    <ul>
+      <li><strong>Delete your data:</strong> You can delete all your books and data from within the app.</li>
+      <li><strong>Cancel subscription:</strong> Cancel anytime via iPhone Settings &gt; Apple ID &gt; Subscriptions.</li>
+      <li><strong>Contact us:</strong> Reach out with any privacy questions.</li>
+    </ul>
+
+    <h2>8. Changes</h2>
+    <p>This policy may be updated. Significant changes will be communicated through the app. The last updated date is shown at the top of this page.</p>
+
+    <h2>9. Contact</h2>
+    <p>For privacy-related questions: <a href="mailto:shelfsage@proton.me">shelfsage@proton.me</a></p>
+
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>&copy; 2026 ShelfSage. Tüm hakları saklıdır / All rights reserved.</p>
+  <p style="margin-top: 6px;"><a href="terms-of-use.html">Kullanım Şartları / Terms of Use</a></p>
+</div>
+
+<script>
+function switchLang(lang) {
+  document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('lang-' + lang).classList.add('active');
+  document.querySelector('[onclick="switchLang(\'' + lang + '\')"]').classList.add('active');
+}
+</script>
+
+</body>
+</html>
