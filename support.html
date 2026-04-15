@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShelfSage — Destek / Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sage: #2D6A4F;
+    --sage-dark: #1B4332;
+    --sage-light: #D8F3DC;
+    --gold: #B8860B;
+    --parchment: #FDFBF7;
+    --ink: #2C2C2C;
+    --ink-muted: #6B7280;
+    --border: #E8E4DD;
+    --max-w: 720px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', -apple-system, sans-serif;
+    background: var(--parchment);
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: linear-gradient(135deg, var(--sage-dark) 0%, var(--sage) 100%);
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  .header-brand {
+    font-family: 'Lora', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: -0.5px;
+  }
+  .header-brand span { color: var(--sage-light); }
+  .header-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.7);
+    margin-top: 6px;
+  }
+  .header-tagline {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 10px;
+  }
+
+  /* ── Language Toggle ── */
+  .lang-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px 24px 0;
+  }
+  .lang-btn {
+    padding: 6px 18px;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    background: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink-muted);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .lang-btn.active {
+    background: var(--sage);
+    color: #fff;
+    border-color: var(--sage);
+  }
+
+  /* ── Content ── */
+  .content {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 32px 24px 80px;
+  }
+  .lang-section { display: none; }
+  .lang-section.active { display: block; }
+
+  h2 {
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--sage-dark);
+    margin: 36px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--sage-light);
+  }
+  h2:first-child { margin-top: 0; }
+
+  p { margin-bottom: 14px; font-size: 15px; }
+
+  ul {
+    margin: 0 0 14px 20px;
+    font-size: 15px;
+  }
+  li { margin-bottom: 8px; }
+
+  strong { font-weight: 600; color: var(--sage-dark); }
+
+  a { color: var(--sage); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+  a:hover { border-bottom-color: var(--sage); }
+
+  .info-box {
+    background: var(--sage-light);
+    border-left: 3px solid var(--sage);
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    margin: 20px 0;
+    font-size: 14px;
+  }
+
+  .contact-box {
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin: 20px 0;
+    text-align: center;
+  }
+  .contact-box a {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--sage);
+    border-bottom: none;
+  }
+  .contact-box p {
+    margin-bottom: 8px;
+    color: var(--ink-muted);
+    font-size: 14px;
+  }
+
+  .faq-q {
+    font-weight: 600;
+    color: var(--sage-dark);
+    margin-bottom: 4px;
+  }
+  .faq-a {
+    margin-bottom: 20px;
+  }
+
+  /* ── Footer ── */
+  .footer {
+    text-align: center;
+    padding: 32px 24px;
+    border-top: 1px solid var(--border);
+    max-width: var(--max-w);
+    margin: 0 auto;
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+  .footer a { color: var(--sage); }
+  .footer-links { margin-top: 6px; }
+  .footer-links a { margin: 0 8px; }
+
+  @media (max-width: 480px) {
+    .header { padding: 36px 20px 32px; }
+    .header-brand { font-size: 24px; }
+    .content { padding: 24px 20px 60px; }
+    h2 { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-brand">Shelf<span>Sage</span></div>
+  <div class="header-title">Destek / Support</div>
+  <div class="header-tagline">Your personal library, reimagined.</div>
+</div>
+
+<div class="lang-toggle">
+  <button class="lang-btn active" onclick="switchLang('tr')">Türkçe</button>
+  <button class="lang-btn" onclick="switchLang('en')">English</button>
+</div>
+
+<div class="content">
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- TÜRKÇE                                 -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="lang-tr" class="lang-section active">
+
+    <h2>ShelfSage Nedir?</h2>
+    <p>ShelfSage, kişisel kitap kütüphanenizi yönetmenize yardımcı olan bir iOS uygulamasıdır. ISBN barkod tarama, özel raf düzenleme, okuma ilerleme takibi, hedef ve seri takibi ile yapay zeka destekli kitap sohbeti sunar.</p>
+
+    <h2>Sıkça Sorulan Sorular</h2>
+
+    <p class="faq-q">Kitap nasıl eklenir?</p>
+    <p class="faq-a">Kütüphane sekmesindeki kamera ikonuna dokunun ve kitabınızın arka kapağındaki ISBN barkodunu tarayın. Kitap bilgileri otomatik olarak getirilir. Ayrıca "+" butonuyla manuel olarak da ekleyebilirsiniz.</p>
+
+    <p class="faq-q">Sage AI nedir?</p>
+    <p class="faq-a">Sage, kitaplarınız hakkında sohbet edebileceğiniz yapay zeka kitap rehberinizdir. Okuduğunuz kitabın temalarını sorabilir, kişisel öneriler isteyebilir veya bir yazar hakkında bilgi alabilirsiniz. Sage yalnızca kitap ve edebiyat konularında yanıt verir.</p>
+
+    <p class="faq-q">Aboneliğimi nasıl iptal ederim?</p>
+    <p class="faq-a">iPhone'unuzda Ayarlar → Apple ID → Abonelikler yolunu izleyin, ShelfSage Pro'yu bulun ve "Aboneliği İptal Et" seçeneğine dokunun. Mevcut dönemin sonuna kadar Pro özelliklerini kullanmaya devam edersiniz.</p>
+
+    <p class="faq-q">Verilerimi nasıl silebilirim?</p>
+    <p class="faq-a">Uygulama içinde sağ üst köşedeki ayarlar (dişli) ikonuna dokunun → "Tüm Verileri Sil" seçeneğini kullanın. Bu işlem tüm kitaplarınızı, raflarınızı, sohbet geçmişinizi ve ayarlarınızı kalıcı olarak siler.</p>
+
+    <p class="faq-q">Ücretsiz sürümde neler var?</p>
+    <p class="faq-a">Ücretsiz olarak 25 kitaba kadar kütüphane yönetimi, raf düzenleme, okuma takibi ve ayda 10 AI mesajı kullanabilirsiniz. Pro ile sınırsız kitap, ayda 1000 AI mesajı ve iCloud eşzamanlama açılır.</p>
+
+    <p class="faq-q">Verilerim güvende mi?</p>
+    <p class="faq-a">Verileriniz cihazınızda yerel olarak saklanır. Pro kullanıcılar için iCloud eşzamanlama Apple'ın uçtan uca şifreleme altyapısını kullanır. Üçüncü taraf analitik veya reklam SDK'sı kullanmıyoruz.</p>
+
+    <h2>İletişim</h2>
+    <div class="contact-box">
+      <p>Sorularınız, önerileriniz veya sorun bildirmek için:</p>
+      <a href="mailto:shelfsageapp@proton.me">shelfsageapp@proton.me</a>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- ENGLISH                                -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="lang-en" class="lang-section">
+
+    <h2>What is ShelfSage?</h2>
+    <p>ShelfSage is an iOS app that helps you manage your personal book library. It offers ISBN barcode scanning, custom shelf organization, reading progress tracking, goals and streak tracking, and AI-powered book discussions.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <p class="faq-q">How do I add a book?</p>
+    <p class="faq-a">Tap the camera icon in the Library tab and scan the ISBN barcode on the back of your book. Book details are fetched automatically. You can also tap "+" to add books manually.</p>
+
+    <p class="faq-q">What is Sage AI?</p>
+    <p class="faq-a">Sage is your AI book companion — you can chat about the books you're reading, ask for personalized recommendations, or learn about an author's works. Sage only responds to book and literature-related topics.</p>
+
+    <p class="faq-q">How do I cancel my subscription?</p>
+    <p class="faq-a">Go to iPhone Settings → Apple ID → Subscriptions, find ShelfSage Pro, and tap "Cancel Subscription." You'll continue to have Pro access until the end of your current billing period.</p>
+
+    <p class="faq-q">How do I delete my data?</p>
+    <p class="faq-a">In the app, tap the settings (gear) icon in the top right → use "Delete All Data." This permanently removes all your books, shelves, chat history, and settings.</p>
+
+    <p class="faq-q">What's included for free?</p>
+    <p class="faq-a">The free tier includes library management for up to 25 books, shelf organization, reading tracking, and 10 AI messages per month. Pro unlocks unlimited books, 1000 AI messages per month, and iCloud sync.</p>
+
+    <p class="faq-q">Is my data safe?</p>
+    <p class="faq-a">Your data is stored locally on your device. iCloud sync for Pro users uses Apple's end-to-end encryption infrastructure. We do not use any third-party analytics or advertising SDKs.</p>
+
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <p>For questions, suggestions, or to report an issue:</p>
+      <a href="mailto:shelfsageapp@proton.me">shelfsageapp@proton.me</a>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>&copy; 2026 ShelfSage. Tüm hakları saklıdır / All rights reserved.</p>
+  <div class="footer-links">
+    <a href="privacy-policy.html">Gizlilik Politikası / Privacy Policy</a>
+    <a href="terms-of-use.html">Kullanım Şartları / Terms of Use</a>
+  </div>
+</div>
+
+<script>
+function switchLang(lang) {
+  document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('lang-' + lang).classList.add('active');
+  document.querySelector('[onclick="switchLang(\'' + lang + '\')"]').classList.add('active');
+}
+</script>
+
+</body>
+</html>
